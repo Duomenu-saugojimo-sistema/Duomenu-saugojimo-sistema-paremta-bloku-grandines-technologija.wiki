@@ -638,7 +638,7 @@ href="file:///C:/Users/antan/AppData/Local/Packages/oice_16_974fa576_32c1d314_2e
    Name="Smart Link"/>
  </w:LatentStyles>
 </xml><![endif]-->
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -836,9 +836,8 @@ ol
 ul
 	{margin-bottom:0cm;}
 -->
-</style>
 <!--[if gte mso 10]>
-<style>
+
  /* Style Definitions */
  table.MsoNormalTable
 	{mso-style-name:"Table Normal";
